@@ -1,0 +1,10 @@
+# Nmap 7.98 scan initiated Thu Mar 19 10:27:38 2026 as: /usr/lib/nmap/nmap --privileged -sV -oN scans/testfire_nmap.txt demo.testfire.net
+Nmap scan report for demo.testfire.net (65.61.137.117)
+Host is up (0.027s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT    STATE SERVICE  VERSION
+80/tcp  open  http     Apache Tomcat/Coyote JSP engine 1.1
+443/tcp open  ssl/http Apache Tomcat/Coyote JSP engine 1.1
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Mar 19 10:29:00 2026 -- 1 IP address (1 host up) scanned in 82.16 seconds

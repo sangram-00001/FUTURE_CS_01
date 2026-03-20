@@ -1,0 +1,6 @@
+Server:		192.168.56.2
+Address:	192.168.56.2#53
+
+Non-authoritative answer:
+Name:	demo.testfire.net
+Address: 65.61.137.117
